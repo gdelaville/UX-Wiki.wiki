@@ -1,3 +1,7 @@
+## Design sprint 
+Guide par google, avec plein de modalités d'idéation et de vote
+https://drive.google.com/file/d/0B9XLS65uViVMY21XVm5aa0FvUWM/view?usp=sharing
+
 ## Ice breakers
 ## Ideation
 ## Voting
